@@ -1,0 +1,117 @@
+/* ===== ESTILOS GENERALES ===== */
+body{
+	background-color: #002424;
+	/* Arial primero; si no existe en el dispositivo, usa cualquier sans-serif */
+	font-family: Arial, sans-serif;
+}
+
+p{
+	color: white;
+	text-align: center;
+}
+
+
+/* ===== ENCABEZADO ===== */
+header{
+	background-color: white;
+}
+
+h1{
+	text-align: center;
+	font-style: italic;
+}
+
+/* Sin esta regla, el subtítulo saldría blanco sobre fondo blanco,
+   porque la regla general "p" lo pinta de blanco. */
+.subtituloHeader{
+	text-align: center;
+	color: black;
+	font-size: 0.83em;
+	font-weight: bold;
+}
+
+
+/* ===== PRESENTACIÓN ===== */
+/* max-width limita el largo de línea para que el texto sea cómodo de leer */
+.intro p{
+	max-width: 70ch;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+/* El azul predeterminado de los enlaces se lee mal sobre fondo oscuro */
+.intro a,
+footer a{
+	color: #9AD7FF;
+}
+
+
+/* ===== CUADROS (estilo común a todas las redes) ===== */
+.cuadro{
+	width: 100%;           /* se adapta a pantallas angostas... */
+	max-width: 500px;      /* ...pero nunca pasa de 500px */
+	box-sizing: border-box; /* el padding cuenta dentro del ancho total */
+	margin-bottom: 20px;
+	padding: 4px 20px 12px;
+	border-radius: 20px;
+	color: black;
+}
+
+h2{
+	text-align: left;
+	font-style: italic;
+	font-size: 2.2rem;
+	color: black;
+}
+
+.cuentas{
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.cuentas li{
+	text-align: center;
+	margin-bottom: 12px;
+}
+
+/* Azul muy oscuro: mantiene buen contraste sobre todos los colores pastel */
+.cuentas a{
+	color: #00114D;
+	font-weight: bold;
+}
+
+
+/* ===== COLOR DE CADA RED (lo único que cambia entre cuadros) ===== */
+.youtube{
+	background-color: #FF8080;
+}
+
+.instagram{
+	background-color: #FFBE5C;
+}
+
+.twitch{
+	background-color: #FF99F8;
+}
+
+.roblox{
+	background-color: #CFCFCF;
+}
+
+.discord{
+	background-color: #7072FF;
+}
+
+
+/* ===== PIE DE PÁGINA ===== */
+footer{
+	text-align: center;
+	background-color: black;
+	color: white;
+}
+
+footer p{
+	font-size: 0.83em;
+	font-weight: bold;
+}
