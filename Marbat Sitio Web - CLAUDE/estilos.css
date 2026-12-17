@@ -47,21 +47,30 @@ footer a{
 
 
 /* ===== CUADROS (estilo común a todas las redes) ===== */
+/* Variables CSS (--nombre): cada red solo cambia sus 3 colores y el resto
+   del diseño se hereda de aquí. Estos son los valores por defecto. */
 .cuadro{
-	width: 100%;           /* se adapta a pantallas angostas... */
-	max-width: 500px;      /* ...pero nunca pasa de 500px */
-	box-sizing: border-box; /* el padding cuenta dentro del ancho total */
+	--fondo: #FFFFFF;
+	--texto: #000000;
+	--enlace: #00114D;
+
+	background-color: var(--fondo);
+	color: var(--texto);
+	width: 100%;            /* se adapta a pantallas angostas... */
+	max-width: 500px;       /* ...pero nunca pasa de 500px */
+	box-sizing: border-box; /* el padding y el borde cuentan dentro del ancho total */
 	margin-bottom: 20px;
 	padding: 4px 20px 12px;
 	border-radius: 20px;
-	color: black;
+	/* Borde claro y translúcido: separa del fondo los cuadros oscuros */
+	border: 2px solid rgba(255, 255, 255, 0.4);
 }
 
 h2{
 	text-align: left;
 	font-style: italic;
 	font-size: 2.2rem;
-	color: black;
+	color: inherit; /* toma el color de texto del cuadro */
 }
 
 .cuentas{
@@ -75,32 +84,160 @@ h2{
 	margin-bottom: 12px;
 }
 
-/* Azul muy oscuro: mantiene buen contraste sobre todos los colores pastel */
 .cuentas a{
-	color: #00114D;
+	color: var(--enlace);
 	font-weight: bold;
 }
 
 
-/* ===== COLOR DE CADA RED (lo único que cambia entre cuadros) ===== */
+/* ===== COLORES DE CADA RED ===== */
+/* IMPORTANTE: estas reglas van DESPUÉS de .cuadro. Ambas tienen la misma
+   especificidad (una clase), así que gana la que aparece más abajo. */
+
 .youtube{
-	background-color: #FF8080;
+	--fondo: #FF8080;
 }
 
 .instagram{
-	background-color: #FFBE5C;
+	--fondo: #FFBE5C;
 }
 
 .twitch{
-	background-color: #FF99F8;
+	--fondo: #FF99F8;
 }
 
 .roblox{
-	background-color: #CFCFCF;
+	--fondo: #CFCFCF;
 }
 
 .discord{
-	background-color: #7072FF;
+	--fondo: #7072FF;
+}
+
+.newgrounds{
+	--fondo: #FF9F43;
+}
+
+.facebook{
+	--fondo: #4C8BF5;
+}
+
+.whatsapp{
+	--fondo: #A8E6A1;
+}
+
+.github{
+	--fondo: #111111;
+	--texto: #FFFFFF;
+	--enlace: #9AD7FF;
+}
+
+.stackoverflow{
+	--fondo: #FFD84D;
+}
+
+.reddit{
+	--fondo: #FF7A45;
+}
+
+.tiktok{
+	--fondo: #111111;
+	--texto: #FFFFFF;
+	--enlace: #6FF3EE;
+}
+
+.twitterx{
+	--fondo: #8FD8FF;
+}
+
+.xbox{
+	--fondo: #107C10;
+	--texto: #FFFFFF;
+	--enlace: #E3FFE3;
+}
+
+.nintendo{
+	--fondo: #D40F1F;
+	--texto: #FFFFFF;
+	--enlace: #FFE3E3;
+}
+
+.steam{
+	--fondo: #1B3358;
+	--texto: #FFFFFF;
+	--enlace: #9AD7FF;
+}
+
+.googleplay{
+	--fondo: #FFFFFF;
+}
+
+.gamejolt{
+	--fondo: #7ED957;
+}
+
+.gamebanana{
+	--fondo: #FFF176;
+}
+
+.itchio{
+	--fondo: #FA5C5C;
+}
+
+.romhackingnet{
+	--fondo: #B8D0DC;
+}
+
+.romhackingcom{
+	--fondo: #3A3F44;
+	--texto: #8FD3FF;
+	--enlace: #D6F0FF;
+}
+
+.smwcentral{
+	--fondo: #C62828;
+	--texto: #FFFFFF;
+	--enlace: #FFF0F0;
+}
+
+.mugenarchive{
+	--fondo: #ECECEC;
+}
+
+.mugenffa{
+	--fondo: #1F6FA8;
+	--texto: #FFFFFF;
+	--enlace: #DCF0FF;
+}
+
+.mediafire{
+	--fondo: #62C4F5;
+}
+
+.deviantart{
+	--fondo: #98E8C1;
+}
+
+.projectz{
+	--fondo: #FFC08A;
+}
+
+.oluolu{
+	--fondo: #5CBF60;
+}
+
+.tumblr{
+	--fondo: #2F5DA8;
+	--texto: #FFFFFF;
+	--enlace: #CFE6FF;
+}
+
+.metacritic{
+	--fondo: #FFE9A0;
+}
+
+.rockstar{
+	--fondo: #FF9EC4;
 }
 
 
