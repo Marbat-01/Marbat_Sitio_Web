@@ -7,13 +7,17 @@
 	<!-- viewport: permite que la página se adapte al ancho de un teléfono. -->
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Marbat WebSite</title>
+	<!-- Fuente Rubik (Google Fonts). Si no carga, el navegador usa Arial. -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,500;0,600;1,700;1,800&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
 
 	<header>
-		<h1>MARBAT SITIO WEB</h1>
+		<h1>MARBAT - SITIO WEB [Prototipo]</h1>
 		<p class="subtituloHeader">Sitio web oficial de Marbat / Mario Roberto</p>
 	</header>
 
@@ -35,11 +39,9 @@
 		</section>
 
 		<!--
-			CÓMO COMPLETAR LOS ENLACES PENDIENTES:
-			En Notepad++ presione Ctrl + F y busque  PEGAR_URL_AQUI  (enlaces)
-			o  PEGAR_CODIGO_AQUI  (código de amigo de Nintendo Switch).
-			Reemplace cada marcador por la URL (o el código) real.
+			CÓMO FUNCIONA ESTA SECCIÓN:
 			Si un sitio no tiene enlace público, borre la etiqueta <a ...> y deje solo el texto.
+			Los cuadros nuevos deben ir DENTRO de <div class="cuadros">, antes de su </div> de cierre.
 
 			Cada cuadro tiene la misma estructura:
 			<section class="cuadro NOMBRE-DE-LA-RED"> + título <h2> + lista <ul class="cuentas">.
@@ -47,248 +49,252 @@
 			Para añadir una red nueva, copie un <section> completo y cree su color en estilos.css.
 		-->
 
-		<!-- ===== REDES QUE YA ESTABAN ===== -->
+		<div class="cuadros">
 
-		<section class="cuadro youtube">
-			<h2>YOUTUBE</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.youtube.com/channel/UC4V2ZV79te93jyS05RqLvhQ" target="_blank" rel="noopener noreferrer">Marbat (@mar-bat)</a></li>
-				<li><a href="https://www.youtube.com/channel/UC2jd2ILppKPDnBt0ql7z2Hw" target="_blank" rel="noopener noreferrer">Mar-bot (@mar-bot)</a></li>
-				<li><a href="https://www.youtube.com/channel/UCE61wXwVGLoLnSGF7Gr3QUA" target="_blank" rel="noopener noreferrer">Marbat Lore Oficial (@marbat-stories)</a></li>
-				<li><a href="https://www.youtube.com/channel/UCUnkm7MFyE6Wu1AkBoOxOYA" target="_blank" rel="noopener noreferrer">FNF: Marbat Violence (@FNFMarbatViolence)</a></li>
-			</ul>
-		</section>
+			<!-- ===== REDES QUE YA ESTABAN ===== -->
 
-		<section class="cuadro instagram">
-			<h2>INSTAGRAM</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.instagram.com/marbat_12" target="_blank" rel="noopener noreferrer">Mario Roberto (@marbat_12)</a></li>
-			</ul>
-		</section>
+			<section class="cuadro youtube">
+				<h2>YOUTUBE</h2>
+				<ul class="cuentas">
+					<li><a href="https://www.youtube.com/channel/UC4V2ZV79te93jyS05RqLvhQ" target="_blank" rel="noopener noreferrer">Marbat (@mar-bat)</a></li>
+					<li><a href="https://www.youtube.com/channel/UC2jd2ILppKPDnBt0ql7z2Hw" target="_blank" rel="noopener noreferrer">Mar-bot (@mar-bot)</a></li>
+					<li><a href="https://www.youtube.com/channel/UCE61wXwVGLoLnSGF7Gr3QUA" target="_blank" rel="noopener noreferrer">Marbat Lore Oficial (@marbat-stories)</a></li>
+					<li><a href="https://www.youtube.com/channel/UCUnkm7MFyE6Wu1AkBoOxOYA" target="_blank" rel="noopener noreferrer">FNF: Marbat Violence (@FNFMarbatViolence)</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro twitch">
-			<h2>TWITCH</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.twitch.tv/marbatwitch" target="_blank" rel="noopener noreferrer">Marbatwitch</a></li>
-			</ul>
-		</section>
+			<section class="cuadro instagram">
+				<h2>INSTAGRAM</h2>
+				<ul class="cuentas">
+					<li><a href="https://www.instagram.com/marbat_12" target="_blank" rel="noopener noreferrer">Mario Roberto (@marbat_12)</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro roblox">
-			<h2>ROBLOX</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.roblox.com/users/3325497296/profile" target="_blank" rel="noopener noreferrer">MarbatBlox (Marbat_XYT)</a></li>
-			</ul>
-		</section>
+			<section class="cuadro twitch">
+				<h2>TWITCH</h2>
+				<ul class="cuentas">
+					<li><a href="https://www.twitch.tv/marbatwitch" target="_blank" rel="noopener noreferrer">Marbatwitch</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro discord">
-			<h2>DISCORD</h2>
-			<ul class="cuentas">
-				<li>Usuario: <strong>@marbat1</strong></li>
-				<li><a href="https://discord.com/invite/BduThpr6KQ" target="_blank" rel="noopener noreferrer">Servidor de variedad</a></li>
-			</ul>
-		</section>
+			<section class="cuadro roblox">
+				<h2>ROBLOX</h2>
+				<ul class="cuentas">
+					<li><a href="https://www.roblox.com/users/3325497296/profile" target="_blank" rel="noopener noreferrer">MarbatBlox (Marbat_XYT)</a></li>
+				</ul>
+			</section>
 
-		<!-- ===== REDES NUEVAS (URL pendientes) ===== -->
+			<section class="cuadro discord">
+				<h2>DISCORD</h2>
+				<ul class="cuentas">
+					<li>Usuario: <strong>@marbat1</strong></li>
+					<li><a href="https://discord.com/invite/BduThpr6KQ" target="_blank" rel="noopener noreferrer">Servidor de variedad</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro newgrounds">
-			<h2>NEWGROUNDS</h2>
-			<ul class="cuentas">
-				<li><a href="https://mar-bat.newgrounds.com/" target="_blank" rel="noopener noreferrer">Mar-Bat</a></li>
-			</ul>
-		</section>
+			<!-- ===== REDES NUEVAS ===== -->
 
-		<section class="cuadro facebook">
-			<h2>FACEBOOK</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.facebook.com/MarBatF/" target="_blank" rel="noopener noreferrer">Mario Roberto</a></li>
-				<li><a href="https://www.facebook.com/Marbat01/" target="_blank" rel="noopener noreferrer">Marbat</a></li>
-			</ul>
-		</section>
+			<section class="cuadro newgrounds">
+				<h2>NEWGROUNDS</h2>
+				<ul class="cuentas">
+					<li><a href="https://mar-bat.newgrounds.com/" target="_blank" rel="noopener noreferrer">Mar-Bat</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro whatsapp">
-			<h2>WHATSAPP</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.whatsapp.com/channel/0029VaDzotfIN9iivKUzEO2S" target="_blank" rel="noopener noreferrer">Marito Marbat</a></li>
-			</ul>
-		</section>
+			<section class="cuadro facebook">
+				<h2>FACEBOOK</h2>
+				<ul class="cuentas">
+					<li><a href="https://www.facebook.com/MarBatF/" target="_blank" rel="noopener noreferrer">Mario Roberto</a></li>
+					<li><a href="https://www.facebook.com/Marbat01/" target="_blank" rel="noopener noreferrer">Marbat</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro github">
-			<h2>GITHUB</h2>
-			<ul class="cuentas">
-				<li><a href="https://github.com/Marbat-01" target="_blank" rel="noopener noreferrer">Marbat-01</a></li>
-			</ul>
-		</section>
+			<section class="cuadro whatsapp">
+				<h2>WHATSAPP</h2>
+				<ul class="cuentas">
+					<li><a href="https://www.whatsapp.com/channel/0029VaDzotfIN9iivKUzEO2S" target="_blank" rel="noopener noreferrer">Marito Marbat</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro stackoverflow">
-			<h2>STACK OVERFLOW</h2>
-			<ul class="cuentas">
-				<li><a href="https://es.stackoverflow.com/users/509969/marbat" target="_blank" rel="noopener noreferrer">Marbat</a></li>
-			</ul>
-		</section>
+			<section class="cuadro github">
+				<h2>GITHUB</h2>
+				<ul class="cuentas">
+					<li><a href="https://github.com/Marbat-01" target="_blank" rel="noopener noreferrer">Marbat-01</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro reddit">
-			<h2>REDDIT</h2>
-			<ul class="cuentas">
-				<li><a href="https://reddit.com/user/Marbat_r" target="_blank" rel="noopener noreferrer">Marbat_r</a></li>
-			</ul>
-		</section>
+			<section class="cuadro stackoverflow">
+				<h2>STACK OVERFLOW</h2>
+				<ul class="cuentas">
+					<li><a href="https://es.stackoverflow.com/users/509969/marbat" target="_blank" rel="noopener noreferrer">Marbat</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro tiktok">
-			<h2>TIKTOK</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.tiktok.com/@marbat64" target="_blank" rel="noopener noreferrer">Marbat64</a></li>
-				<li><a href="https://www.tiktok.com/@marbat128" target="_blank" rel="noopener noreferrer">Marbat128</a></li>
-			</ul>
-		</section>
+			<section class="cuadro reddit">
+				<h2>REDDIT</h2>
+				<ul class="cuentas">
+					<li><a href="https://reddit.com/user/Marbat_r" target="_blank" rel="noopener noreferrer">Marbat_r</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro twitterx">
-			<h2>TWITTER / X</h2>
-			<ul class="cuentas">
-				<li><a href="https://x.com/Marbat02" target="_blank" rel="noopener noreferrer">Marbat02</a></li>
-			</ul>
-		</section>
+			<section class="cuadro tiktok">
+				<h2>TIKTOK</h2>
+				<ul class="cuentas">
+					<li><a href="https://www.tiktok.com/@marbat64" target="_blank" rel="noopener noreferrer">Marbat64</a></li>
+					<li><a href="https://www.tiktok.com/@marbat128" target="_blank" rel="noopener noreferrer">Marbat128</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro xbox">
-			<h2>XBOX</h2>
-			<ul class="cuentas">
-				<li><a href="https://play.xbox.com/user/MarBat%20xbox" target="_blank" rel="noopener noreferrer">MarBat xbox</a></li>
-			</ul>
-		</section>
+			<section class="cuadro twitterx">
+				<h2>TWITTER / X</h2>
+				<ul class="cuentas">
+					<li><a href="https://x.com/Marbat02" target="_blank" rel="noopener noreferrer">Marbat02</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro nintendo">
-			<h2>NINTENDO SWITCH</h2>
-			<ul class="cuentas">
-				<li>Código de amigo: <strong>SW-2318-5485-9015</strong></li>
-			</ul>
-		</section>
+			<section class="cuadro xbox">
+				<h2>XBOX</h2>
+				<ul class="cuentas">
+					<li><a href="https://play.xbox.com/user/MarBat%20xbox" target="_blank" rel="noopener noreferrer">MarBat xbox</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro steam">
-			<h2>STEAM</h2>
-			<ul class="cuentas">
-				<li><a href="https://steamcommunity.com/id/marbatpc/" target="_blank" rel="noopener noreferrer">Marbatpc</a></li>
-			</ul>
-		</section>
+			<section class="cuadro nintendo">
+				<h2>NINTENDO SWITCH</h2>
+				<ul class="cuentas">
+					<li>Código de amigo: <strong>SW-2318-5485-9015</strong></li>
+				</ul>
+			</section>
 
-		<section class="cuadro googleplay">
-			<h2>GOOGLE PLAY JUEGOS [No URL]</h2>
-			<ul class="cuentas">
-				<li><a href="https://steamcommunity.com/id/marbatpc/" target="_blank" rel="noopener noreferrer">MarbatG</a></li>
-			</ul>
-		</section>
+			<section class="cuadro steam">
+				<h2>STEAM</h2>
+				<ul class="cuentas">
+					<li><a href="https://steamcommunity.com/id/marbatpc/" target="_blank" rel="noopener noreferrer">Marbatpc</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro gamejolt">
-			<h2>GAMEJOLT</h2>
-			<ul class="cuentas">
-				<li><a href="https://gamejolt.com/@MarBatJolt" target="_blank" rel="noopener noreferrer">MarbatJolt</a></li>
-				<li><a href="https://gamejolt.com/@Marbat" target="_blank" rel="noopener noreferrer">Marbat</a></li>
-			</ul>
-		</section>
+			<section class="cuadro googleplay">
+				<h2>GOOGLE PLAY JUEGOS</h2>
+				<ul class="cuentas">
+					<li><p class="marbatg"><b>MarbatG</b></p></li>
+				</ul>
+			</section>
 
-		<section class="cuadro gamebanana">
-			<h2>GAMEBANANA</h2>
-			<ul class="cuentas">
-				<li><a href="https://gamebanana.com/members/4831685" target="_blank" rel="noopener noreferrer">Marbat GB</a></li>
-			</ul>
-		</section>
+			<section class="cuadro gamejolt">
+				<h2>GAMEJOLT</h2>
+				<ul class="cuentas">
+					<li><a href="https://gamejolt.com/@MarBatJolt" target="_blank" rel="noopener noreferrer">MarbatJolt</a></li>
+					<li><a href="https://gamejolt.com/@Marbat" target="_blank" rel="noopener noreferrer">Marbat</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro speedrun">
-			<h2>SPEEDRUN</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.speedrun.com/users/Marbat">Marbat</a></li>
-			</ul>
-		</section>
+			<section class="cuadro gamebanana">
+				<h2>GAMEBANANA</h2>
+				<ul class="cuentas">
+					<li><a href="https://gamebanana.com/members/4831685" target="_blank" rel="noopener noreferrer">Marbat GB</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro itchio">
-			<h2>ITCH.IO</h2>
-			<ul class="cuentas">
-				<li><a href="https://marbat.itch.io/" target="_blank" rel="noopener noreferrer">MarBat</a></li>
-			</ul>
-		</section>
+			<section class="cuadro speedrun">
+				<h2>SPEEDRUN</h2>
+				<ul class="cuentas">
+					<li><a href="https://www.speedrun.com/users/Marbat">Marbat</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro romhackingnet">
-			<h2>ROMHACKING.NET</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.romhacking.net/forum/index.php?action=profile;u=203569" target="_blank" rel="noopener noreferrer">Marbat</a></li>
-			</ul>
-		</section>
+			<section class="cuadro itchio">
+				<h2>ITCH.IO</h2>
+				<ul class="cuentas">
+					<li><a href="https://marbat.itch.io/" target="_blank" rel="noopener noreferrer">MarBat</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro romhackingcom">
-			<h2>ROMHACKING.COM</h2>
-			<ul class="cuentas">
-				<li><a href="https://romhacking.com/user/Marbat" target="_blank" rel="noopener noreferrer">Marbat</a></li>
-			</ul>
-		</section>
+			<section class="cuadro romhackingnet">
+				<h2>ROMHACKING.NET</h2>
+				<ul class="cuentas">
+					<li><a href="https://www.romhacking.net/forum/index.php?action=profile;u=203569" target="_blank" rel="noopener noreferrer">Marbat</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro smwcentral">
-			<h2>SMW CENTRAL</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.smwcentral.net/?p=profile&id=76619" target="_blank" rel="noopener noreferrer">Marbat</a></li>
-			</ul>
-		</section>
+			<section class="cuadro romhackingcom">
+				<h2>ROMHACKING.COM</h2>
+				<ul class="cuentas">
+					<li><a href="https://romhacking.com/user/Marbat" target="_blank" rel="noopener noreferrer">Marbat</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro mugenarchive">
-			<h2>MUGEN ARCHIVE</h2>
-			<ul class="cuentas">
-				<li><a href="https://mugenarchive.com/forums/member.php?943159-Marbat" target="_blank" rel="noopener noreferrer">Marbat</a></li>
-				<li><a href="https://mugenarchive.com/forums/member.php?943159-Marbat" target="_blank" rel="noopener noreferrer">Marbot</a></li>
-			</ul>
-		</section>
+			<section class="cuadro smwcentral">
+				<h2>SMW CENTRAL</h2>
+				<ul class="cuentas">
+					<li><a href="https://www.smwcentral.net/?p=profile&id=76619" target="_blank" rel="noopener noreferrer">Marbat</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro mugenffa">
-			<h2>MUGEN FREE FOR ALL</h2>
-			<ul class="cuentas">
-				<li><a href="https://mugenfreeforall.com/profile/34250-marbat/" target="_blank" rel="noopener noreferrer">Marbat</a></li>
-			</ul>
-		</section>
+			<section class="cuadro mugenarchive">
+				<h2>MUGEN ARCHIVE</h2>
+				<ul class="cuentas">
+					<li><a href="https://mugenarchive.com/forums/member.php?943159-Marbat" target="_blank" rel="noopener noreferrer">Marbat</a></li>
+					<li><a href="https://mugenarchive.com/forums/member.php?943638-Marbot" target="_blank" rel="noopener noreferrer">Marbot</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro mediafire">
-			<h2>MEDIAFIRE</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.mediafire.com/file/1h5ogojesxx1n97/FNF_marbat_violence_demo-0-1-1.rar/file" target="_blank" rel="noopener noreferrer">Marbat YT</a></li>
-			</ul>
-		</section>
+			<section class="cuadro mugenffa">
+				<h2>MUGEN FREE FOR ALL</h2>
+				<ul class="cuentas">
+					<li><a href="https://mugenfreeforall.com/profile/34250-marbat/" target="_blank" rel="noopener noreferrer">Marbat</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro deviantart">
-			<h2>DEVIANTART</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.deviantart.com/marbatart" target="_blank" rel="noopener noreferrer">MarBatArt</a></li>
-			</ul>
-		</section>
+			<section class="cuadro mediafire">
+				<h2>MEDIAFIRE</h2>
+				<ul class="cuentas">
+					<li><a href="https://www.mediafire.com/file/1h5ogojesxx1n97/FNF_marbat_violence_demo-0-1-1.rar/file" target="_blank" rel="noopener noreferrer">Marbat YT</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro projectz">
-			<h2>PROJECT Z</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.projz.com/s/u/MarbatPZ" target="_blank" rel="noopener noreferrer">MarbatPZ</a></li>
-			</ul>
-		</section>
+			<section class="cuadro deviantart">
+				<h2>DEVIANTART</h2>
+				<ul class="cuentas">
+					<li><a href="https://www.deviantart.com/marbatart" target="_blank" rel="noopener noreferrer">MarBatArt</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro oluolu">
-			<h2>OLUOLU</h2>
-			<ul class="cuentas">
-				<li><a href="https://oluolu.com/@Marbatolu" target="_blank" rel="noopener noreferrer">MarbatOlu</a></li>
-			</ul>
-		</section>
+			<section class="cuadro projectz">
+				<h2>PROJECT Z</h2>
+				<ul class="cuentas">
+					<li><a href="https://www.projz.com/s/u/MarbatPZ" target="_blank" rel="noopener noreferrer">MarbatPZ</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro tumblr">
-			<h2>TUMBLR</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.tumblr.com/blog/marbat-ok" target="_blank" rel="noopener noreferrer">Marbat-ok</a></li>
-			</ul>
-		</section>
+			<section class="cuadro oluolu">
+				<h2>OLUOLU</h2>
+				<ul class="cuentas">
+					<li><a href="https://oluolu.com/@Marbatolu" target="_blank" rel="noopener noreferrer">MarbatOlu</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro metacritic">
-			<h2>METACRITIC</h2>
-			<ul class="cuentas">
-				<li><a href="https://www.metacritic.com/user/MarbatYT/" target="_blank" rel="noopener noreferrer">MarbatYT</a></li>
-			</ul>
-		</section>
+			<section class="cuadro tumblr">
+				<h2>TUMBLR</h2>
+				<ul class="cuentas">
+					<li><a href="https://marbat-ok.tumblr.com/" target="_blank" rel="noopener noreferrer">Marbat-ok</a></li>
+				</ul>
+			</section>
 
-		<section class="cuadro rockstar">
-			<h2>ROCKSTAR GAMES</h2>
-			<ul class="cuentas">
-				<li><a href="https://socialclub.rockstargames.com/member/Marbat-GTA/games" target="_blank" rel="noopener noreferrer">Marbat-GTA</a></li>
-			</ul>
-		</section>
+			<section class="cuadro metacritic">
+				<h2>METACRITIC</h2>
+				<ul class="cuentas">
+					<li><a href="https://www.metacritic.com/user/MarbatYT/" target="_blank" rel="noopener noreferrer">MarbatYT</a></li>
+				</ul>
+			</section>
+
+			<section class="cuadro rockstar">
+				<h2>ROCKSTAR GAMES</h2>
+				<ul class="cuentas">
+					<li><a href="https://socialclub.rockstargames.com/member/Marbat-GTA/games" target="_blank" rel="noopener noreferrer">Marbat-GTA</a></li>
+				</ul>
+			</section>
+
+		</div>
 
 	</main>
 
@@ -296,6 +302,7 @@
 	<footer>
 		<p>Hecho por Mario Roberto Chavez Fajardo. CSS y HTML escritos con Notepad++.</p>
 		<p>Proyecto planteado desde 2023 con la ayuda de la aplicación gratuita para dispositivos Android: Mimo.</p>
+		<p>C 2026 MARBAT - Todos los derechos reservados - Última actualización: 2026</p>
 		<p><a href="https://www.youtube.com/@mar-bat" target="_blank" rel="noopener noreferrer">YouTube</a></p>
 	</footer>
 
