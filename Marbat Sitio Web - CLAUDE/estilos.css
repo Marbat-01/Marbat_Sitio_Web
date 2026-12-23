@@ -1,8 +1,18 @@
-/* ===== ESTILOS GENERALES ===== */
+/* ===== BASE ===== */
+/* box-sizing: border-box hace que padding y borde cuenten dentro del ancho
+   de cada elemento; evita cálculos raros al dimensionar cajas. */
+*,
+*::before,
+*::after{
+	box-sizing: border-box;
+}
+
 body{
+	margin: 0;
 	background-color: #002424;
-	/* Arial primero; si no existe en el dispositivo, usa cualquier sans-serif */
-	font-family: Arial, sans-serif;
+	/* Rubik primero (se carga desde Google Fonts); Arial y sans-serif como respaldo */
+	font-family: "Rubik", Arial, sans-serif;
+	line-height: 1.5;
 }
 
 p{
@@ -13,30 +23,46 @@ p{
 
 /* ===== ENCABEZADO ===== */
 header{
-	background-color: white;
+	background-color: #001A1A;
+	border-bottom: 1px solid rgba(154, 215, 255, 0.25);
+	padding: 56px 20px 44px;
+	text-align: center;
 }
 
 h1{
-	text-align: center;
+	margin: 0 0 10px;
+	color: white;
+	font-size: clamp(2.2rem, 8vw, 4.25rem); /* crece con la pantalla, entre 2.2rem y 4.25rem */
+	font-weight: 800;
 	font-style: italic;
+	letter-spacing: 0.04em;
+	line-height: 1.1;
+	text-align: center;
 }
 
-/* Sin esta regla, el subtítulo saldría blanco sobre fondo blanco,
-   porque la regla general "p" lo pinta de blanco. */
 .subtituloHeader{
+	margin: 0;
+	color: #9AD7FF;
+	font-size: 1.05rem;
+	font-weight: 400;
 	text-align: center;
-	color: black;
-	font-size: 0.83em;
-	font-weight: bold;
 }
 
 
 /* ===== PRESENTACIÓN ===== */
-/* max-width limita el largo de línea para que el texto sea cómodo de leer */
+/* Bloque de texto sin caja: línea corta (68 caracteres aprox.) y alineado
+   a la izquierda, que es lo más cómodo para leer párrafos largos. */
+.intro{
+	width: min(68ch, calc(100% - 40px));
+	margin: 44px auto 48px;
+}
+
 .intro p{
-	max-width: 70ch;
-	margin-left: auto;
-	margin-right: auto;
+	margin: 0 0 1.1em;
+	color: rgba(255, 255, 255, 0.92);
+	font-size: 1.05rem;
+	line-height: 1.75;
+	text-align: left;
 }
 
 /* El azul predeterminado de los enlaces se lee mal sobre fondo oscuro */
@@ -46,47 +72,127 @@ footer a{
 }
 
 
+/* ===== CUADRÍCULA ===== */
+/* auto-fill + minmax: el navegador calcula cuántas columnas de al menos
+   300px caben. En teléfono: 1 columna; en pantalla ancha: 3 o 4.
+   min(100%, 300px) evita que una pantalla muy angosta se desborde. */
+.cuadros{
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+	gap: 20px;
+	width: min(1200px, calc(100% - 40px));
+	margin: 0 auto 56px;
+}
+
+
 /* ===== CUADROS (estilo común a todas las redes) ===== */
-/* Variables CSS (--nombre): cada red solo cambia sus 3 colores y el resto
+/* Variables CSS (--nombre): cada red solo cambia sus colores y el resto
    del diseño se hereda de aquí. Estos son los valores por defecto. */
 .cuadro{
 	--fondo: #FFFFFF;
 	--texto: #000000;
 	--enlace: #00114D;
 
+	display: flex;
+	flex-direction: column;
 	background-color: var(--fondo);
 	color: var(--texto);
-	width: 100%;            /* se adapta a pantallas angostas... */
-	max-width: 500px;       /* ...pero nunca pasa de 500px */
-	box-sizing: border-box; /* el padding y el borde cuentan dentro del ancho total */
-	margin-bottom: 20px;
-	padding: 4px 20px 12px;
-	border-radius: 20px;
+	padding: 22px;
+	border-radius: 18px;
 	/* Borde claro y translúcido: separa del fondo los cuadros oscuros */
-	border: 2px solid rgba(255, 255, 255, 0.4);
+	border: 2px solid rgba(255, 255, 255, 0.35);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 h2{
-	text-align: left;
+	margin: 0 0 16px;
+	font-size: 1.3rem;
+	font-weight: 800;
 	font-style: italic;
-	font-size: 2.2rem;
+	letter-spacing: 0.03em;
+	line-height: 1.25;
+	text-align: left;
 	color: inherit; /* toma el color de texto del cuadro */
 }
 
 .cuentas{
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
 	list-style: none;
 	margin: 0;
 	padding: 0;
 }
 
 .cuentas li{
+	margin: 0;
 	text-align: center;
-	margin-bottom: 12px;
 }
 
+/* Cada cuenta es un "botón" ancho: más fácil de tocar en el teléfono
+   (alto mínimo de 48px). El borde usa el color de texto del cuadro al 30%,
+   así se adapta solo a cuadros claros y oscuros. El primer "border" es
+   un respaldo para navegadores antiguos que no entienden color-mix(). */
 .cuentas a{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 48px;
+	padding: 10px 16px;
+	border: 2px solid rgba(0, 0, 0, 0.25);
+	border: 2px solid color-mix(in srgb, var(--texto) 30%, transparent);
+	border-radius: 10px;
 	color: var(--enlace);
-	font-weight: bold;
+	font-weight: 600;
+	text-decoration: none;
+	overflow-wrap: anywhere;
+	transition: border-color 0.15s ease;
+}
+
+.cuentas a:hover{
+	border-color: var(--texto);
+}
+
+.marbatg{
+	color: black;
+}
+
+/* Foco visible para quien navega con teclado (tecla Tab) */
+.cuentas a:focus-visible,
+.intro a:focus-visible,
+footer a:focus-visible{
+	outline: 3px solid currentColor;
+	outline-offset: 3px;
+}
+
+/* Entradas que son solo texto (por ejemplo, un usuario o un código de amigo):
+   misma forma que un botón, pero con borde punteado para indicar que no es enlace. */
+.cuentas li:not(:has(a)){
+	padding: 12px 16px;
+	border: 2px dashed rgba(0, 0, 0, 0.25);
+	border: 2px dashed color-mix(in srgb, var(--texto) 30%, transparent);
+	border-radius: 10px;
+	overflow-wrap: anywhere;
+}
+
+/* Elevación al pasar el cursor. Solo en dispositivos con cursor real
+   (en pantallas táctiles el "hover" se queda pegado después de tocar). */
+@media (hover: hover){
+	.cuadro:hover{
+		transform: translateY(-4px);
+		box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45);
+	}
+}
+
+/* Respeta a quien tiene desactivadas las animaciones en su sistema */
+@media (prefers-reduced-motion: reduce){
+	.cuadro,
+	.cuentas a{
+		transition: none;
+	}
+	.cuadro:hover{
+		transform: none;
+	}
 }
 
 
@@ -247,12 +353,16 @@ h2{
 
 /* ===== PIE DE PÁGINA ===== */
 footer{
-	text-align: center;
+	margin-top: 8px;
+	padding: 28px 20px;
 	background-color: black;
+	border-top: 1px solid rgba(255, 255, 255, 0.15);
 	color: white;
+	text-align: center;
 }
 
 footer p{
-	font-size: 0.83em;
-	font-weight: bold;
+	margin: 6px 0;
+	color: rgba(255, 255, 255, 0.85);
+	font-size: 0.85rem;
 }
